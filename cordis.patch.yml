@@ -1,0 +1,21 @@
+- id: permission
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+      auto-approve:
+        sandbox: workspace-write
+        approval: ask
+        name: Auto Approve
+        description: Workspace Write sandbox with independent LLM review for every pending human approval.
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+
+- insert:
+    - id: auto-approve
+      name: dsh-auto-approve

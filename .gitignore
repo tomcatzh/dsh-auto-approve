@@ -1,0 +1,13 @@
+/.llmwiki/
+/AGENTS.md
+/CLAUDE.md
+
+/node_modules/
+/lib/
+/dist/
+/coverage/
+/dogfood-output/
+/validation/
+*.tgz
+*.log
+.DS_Store
